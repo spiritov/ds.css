@@ -1044,4 +1044,35 @@ loading   - loading animation
     translate: 0 calc(calc(1 / 2 * 100%) * -1);
     text-align: center;
   }
+
+  .ds-css .setting {
+    background-color: var(--color-ds-button-default);
+    height: var(--size-info-square);
+    width: var(--size-info-square);
+    background-blend-mode: hard-light;
+    background-image: url('./assets/images/setting.png');
+    text-align: center;
+    align-content: center;
+    align-items: center;
+
+    @starting-style {
+      background-image: url('./assets/images/setting_active.png');
+    }
+  }
+
+  /* square img  */
+  .ds-css .setting > img {
+    margin-top: 6px;
+    -webkit-user-select: none;
+       -moz-user-select: none;
+            user-select: none;
+  }
+
+  .ds-css .setting:active {
+    background-image: url('./assets/images/setting_active.png');
+  }
+
+  .ds-css .setting:active:not(:hover) {
+    background-image: url('./assets/images/setting_inactive.png');
+  }
 }
