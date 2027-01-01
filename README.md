@@ -75,7 +75,10 @@ or, install with npm for use in a web framework. with Svelte, this could look li
 <ds-calendar></ds-calendar>
 ```
 
-## todo
+## contributing notes
+css edits are made in `/src/dev.css`, and `npm run build` builds for `/dist`
 
+## todo
+- animated expanding settings for the setting class
 - more pictochat components(?)
 - extra ds-inspired components(?)
